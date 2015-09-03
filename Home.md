@@ -8,7 +8,16 @@ We can illustrate the program as follows:
 
 
 ## Specifications
-## Design
+
+- Output: Position and speed as function of time.
+- UI: All modelling option can be provided via graphical interface.
+- GUI: A real time graphical display of the physical elements will be integrated. The display clock will be synchronized with the simulation time. The refresh rate will provide the time constraint.
+
+## GUI Design
+
+## Architecture
+
+
 ## Testing
 
 
