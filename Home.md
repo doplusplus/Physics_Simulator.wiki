@@ -4,21 +4,25 @@ Welcome to the PointSimulator wiki!
 The initial ambition of this project is to provide a way to simulate the behavior of a physical object under various forces, and initial conditions. A first milestone in the project development is the simulation of point as physical object. Other objects will then be added.
 We can illustrate the program as follows:
 
-![](https://cloud.githubusercontent.com/assets/13218942/9653306/7a31402a-521a-11e5-9a98-45e035b3e7cc.png)
+![SADTish](https://cloud.githubusercontent.com/assets/13218942/9653306/7a31402a-521a-11e5-9a98-45e035b3e7cc.png)
 
 
 ## Specifications
 - Output: Position and speed as function of time.
 - Input: 
-    Elements to simulate and initial conditions (Material Point's position, mass, velocity, constant forces -default to 0). 
-    Environment parameters (friction, gravity, electromagnetic field -default to None/0)
-    Simulation parameters (duration default to 10 s, computational step default to 0.01s, refresh step default to 0.25s).         
+    * Elements to simulate and initial conditions (Material Point's position, mass, velocity, constant forces -default to 0). 
+    * Environment parameters (friction, gravity, electromagnetic field -default to None/0).
+    * Simulation parameters (duration default to 10 s, computational step default to 0.01s, refresh step default to 0.25s).         
 - UI: All modelling options and inputs can be provided via graphical interface.
 - GUI: A real time graphical display of the physical elements will be integrated. The display clock will be synchronized with the simulation time. The refresh rate will provide the time constraint.
-- GUI: Simulation time and speed of selected point are to be displayed
+- GUI: Simulation time and speed of selected point are to be displayed.
 
 ## GUI Design
-The GUI is designed using Qt or Visual Studio express.
+The GUI is designed using Qt or Visual Studio express.  
+
+![main UI](https://cloud.githubusercontent.com/assets/13218942/9666250/dc0082fa-526c-11e5-96cb-7c8604e3ec6d.png)
+
+
 
 
 ## Architecture
