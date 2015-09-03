@@ -8,12 +8,18 @@ We can illustrate the program as follows:
 
 
 ## Specifications
-
 - Output: Position and speed as function of time.
-- UI: All modelling option can be provided via graphical interface.
+- Input: 
+    Elements to simulate and initial conditions (Material Point's position, mass, velocity, constant forces -default to 0). 
+    Environment parameters (friction, gravity, electromagnetic field -default to None/0)
+    Simulation parameters (duration default to 10 s, computational step default to 0.01s, refresh step default to 0.25s).         
+- UI: All modelling options and inputs can be provided via graphical interface.
 - GUI: A real time graphical display of the physical elements will be integrated. The display clock will be synchronized with the simulation time. The refresh rate will provide the time constraint.
+- GUI: Simulation time and speed of selected point are to be displayed
 
 ## GUI Design
+The GUI is designed using Qt or Visual Studio express.
+
 
 ## Architecture
 
