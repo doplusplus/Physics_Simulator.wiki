@@ -1,18 +1,18 @@
 Welcome to the PointSimulator wiki!
 
 ## Target:
-The initial ambition of this project is to provide a way to simulate the behavior of a physical object under various forces, and initial conditions. A first milestone in the project development is the simulation of point as physical object. Other objects will then be added.
+The initial ambition of this project is to provide a way to simulate the behavior of a physical object under various forces and initial conditions. A first milestone in the project development is the simulation of point as physical object. Other objects will then be added.
 We can illustrate the program as follows:
 
 ![SADTish](https://cloud.githubusercontent.com/assets/13218942/9683579/4a05813c-5309-11e5-803b-20915d5cd899.png)
 
 
 ## Specifications
-- Output: Position and speed as function of time.
 - Input: 
     * Elements to simulate and initial conditions (Material Point's position, mass, velocity, constant forces -default to 0). 
     * Environment parameters (friction, gravity, electromagnetic field -default to None/0).
     * Simulation parameters (duration default to 10 s, computational step default to 0.01s, refresh step default to 0.25s).         
+- Output: Position and speed as function of time.
 - UI: All modelling options and inputs can be provided via graphical interface.
 - GUI: A real time graphical display of the physical elements will be integrated. The display clock will be synchronized with the simulation time. The refresh rate will provide the time constraint.
 - GUI: Simulation time and speed of selected point are to be displayed.
