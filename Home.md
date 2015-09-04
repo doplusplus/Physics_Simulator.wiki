@@ -23,7 +23,10 @@ The GUI will be designed on Qt or Visual Studio express.
 ![main UI](https://cloud.githubusercontent.com/assets/13218942/9666250/dc0082fa-526c-11e5-96cb-7c8604e3ec6d.png)
 
 ## Architecture
-You can see below the architecture diagram.
+You can see below the architecture diagram:  
+  
+![Architecture diagram](https://cloud.githubusercontent.com/assets/13218942/9682969/652d508a-5303-11e5-8939-25ea972f8504.png)  
+
 
 ## Testing
 
