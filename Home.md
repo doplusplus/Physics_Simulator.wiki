@@ -4,7 +4,7 @@ Welcome to the PointSimulator wiki!
 The initial ambition of this project is to provide a way to simulate the behavior of a physical object under various forces, and initial conditions. A first milestone in the project development is the simulation of point as physical object. Other objects will then be added.
 We can illustrate the program as follows:
 
-![SADTish](https://cloud.githubusercontent.com/assets/13218942/9653306/7a31402a-521a-11e5-9a98-45e035b3e7cc.png)
+![SADTish](https://cloud.githubusercontent.com/assets/13218942/9683536/d53b6b3c-5308-11e5-873a-d46d28765e6a.png)
 
 
 ## Specifications
