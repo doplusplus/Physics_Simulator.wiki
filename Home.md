@@ -18,7 +18,7 @@ We can illustrate the program as follows:
 - GUI: Simulation time and speed of selected point are to be displayed.
 
 ## GUI Design
-The GUI will be designed on Qt or Visual Studio express.  
+The GUI will be designed on Qt or Visual Studio express and displayed as follows.  
 
 ![main UI](https://cloud.githubusercontent.com/assets/13218942/9666250/dc0082fa-526c-11e5-96cb-7c8604e3ec6d.png)
 
