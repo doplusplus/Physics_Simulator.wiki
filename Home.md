@@ -1,12 +1,12 @@
 Welcome to the PointSimulator wiki!
 
-## Target:
+## Target
 The initial ambition of this project is to provide a way to simulate the behavior of a physical object under various forces and initial conditions. A first milestone in the project development is the simulation of point as physical object. Other objects will then be added.
 We can illustrate the program as follows:
 
 ![SADTish](https://cloud.githubusercontent.com/assets/13218942/9683579/4a05813c-5309-11e5-803b-20915d5cd899.png)
 
-## Workflow:
+## Workflow
 
 ## Specifications
 - Input: 
@@ -37,12 +37,3 @@ For this project the testing activity consists in:
 - Confrontation to experimental data
 
 Formal verification will eventually be used in order to ensure the correctness of the simulation module.
-
-
-
-
-
-
-.
-
-
