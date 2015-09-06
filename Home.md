@@ -29,5 +29,19 @@ The architecture diagram can be seen below:
 
 
 ## Testing
+The testing activity consists in:
+     - Testing of each class
+     - Testing of each function within their intended data range
+     - Checking that each each function output are within the expected range of other function
+     - Confrontation to experimental data
+
+Formal verification will eventually be used in order to ensure the correctness of the simulation module.
+
+
+
+
+
+
+.
 
 
