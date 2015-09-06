@@ -7,6 +7,11 @@ We can illustrate the program as follows:
 ![SADTish](https://cloud.githubusercontent.com/assets/13218942/9704402/66255280-549d-11e5-9914-2d0121c15bd8.png)
 
 ## Workflow
+The project workflow is illustrated by the following diagram:  
+  
+![workflow](https://cloud.githubusercontent.com/assets/13218942/9705583/1839cb5e-54c1-11e5-8455-342cc8162726.png)
+  
+Current phase: Class level architecture definition
 
 ## Specifications
 - Input: 
