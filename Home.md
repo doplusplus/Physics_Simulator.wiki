@@ -6,6 +6,7 @@ We can illustrate the program as follows:
 
 ![SADTish](https://cloud.githubusercontent.com/assets/13218942/9683579/4a05813c-5309-11e5-803b-20915d5cd899.png)
 
+## Workflow:
 
 ## Specifications
 - Input: 
@@ -30,9 +31,9 @@ The architecture diagram can be seen below:
 
 ## Testing
 For this project the testing activity consists in:
-- Testing each class
-- Testing each function within their intended input range
-- Checking that each function output are within the expected range of other function
+- Testing each class and function independently. (unit testing)
+- Testing each function within their intended input range 
+- Checking the interface between components and data compatibility.
 - Confrontation to experimental data
 
 Formal verification will eventually be used in order to ensure the correctness of the simulation module.
