@@ -2,3 +2,4 @@
 
 - In the "Physical element" constructor, the "application" member of "Force" is to set as pointing to the "Position" member
 
+- "Sim Parameters" contains data detached from "Scene" to allow more flexibility should the application be extended.
