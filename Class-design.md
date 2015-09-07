@@ -15,3 +15,21 @@ The following diagram gives an overview of the classes of the Simulation Unit wh
 - In the "Physical element" constructor, the "application" member of "Force" is to set as pointing to the "Position" member
 
 - "Sim Parameters" contains data detached from "Scene" to allow more flexibility should the application be extended.
+
+### Classes details
+
+* Level 0  
+  - Point
+  - Vect
+  - Sim. parameters
+
+* Level 1
+  - Force
+  - Velocity
+
+* Level 2
+  - Physical element
+  - Material point
+
+*Level 3
+  - SimulationUnit
