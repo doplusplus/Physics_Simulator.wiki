@@ -31,5 +31,5 @@ The following diagram gives an overview of the classes of the Simulation Unit wh
   - Physical element
   - Material point
 
-*Level 3
-  - SimulationUnit
+* Level 3
+  - Simulation Unit
