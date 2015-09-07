@@ -24,6 +24,7 @@ Current phase: Class level architecture definition
 - Output: Position and speed as function of time.
 - UI: All modelling options and inputs can be provided via graphical interface.
 - GUI: A real time graphical display of the physical elements will be integrated. The display clock will be synchronized with the simulation time. The refresh rate will provide the time constraint.
+- GUI: Second time constraint: the time between the computation launch and scene display should be smaller than 2s.
 - GUI: Simulation time and speed of selected point are to be displayed.
 
 ## GUI Design
