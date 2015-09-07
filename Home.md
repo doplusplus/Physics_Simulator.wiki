@@ -1,8 +1,11 @@
 Welcome to the PointSimulator wiki!
+This beta version of the wiki will be useful all along the project development.
+
 
 ## Target
-The initial ambition of this project is to provide a way to simulate the behavior of a physical object under various forces and initial conditions. A first milestone in the project development is the simulation of point as physical object. Other objects will then be added.
-We can illustrate the program as follows:
+The initial ambition of this project is to provide a way to simulate the behavior of a physical object under various forces and initial conditions in a given inertial frame of reference.  
+A first milestone in the project development is the simulation of point as physical object. Other objects will then be added.
+The program can be illustrated as follows:
 
 ![SADTish](https://cloud.githubusercontent.com/assets/13218942/9704402/66255280-549d-11e5-9914-2d0121c15bd8.png)
 
