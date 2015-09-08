@@ -23,8 +23,8 @@ The following diagram gives an overview of the classes of the Simulation Unit wh
 This classes models a point in a 3 dimensional space and is characterized by its Cartesian coordinates x, y, z.  
   
   Public functions: 
-  set(x,y,z) // place the point a the coordinates (x,y,z)
-  nullify()  // set the point at the origin, used as initializer
+  set(x,y,z) // place the point a the coordinates (x,y,z)  
+  nullify()  // set the point at the origin, used as initializer  
   +,-,/,*    // allows simulteanous linear operations on each variable
   - Vect  
   Vect represents a mathematical 3-dimensional vector and is characterized by its Cartesian coordinates x, y, z.  
