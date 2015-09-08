@@ -1,10 +1,10 @@
-# Class level interactions
+## Class level interactions
 
 The following diagram shows the modules main classes and their interactions between.  
    
 ![Class level interactions](https://cloud.githubusercontent.com/assets/13218942/9721500/18151426-5593-11e5-8849-25269bea9d3b.png)
 
-# Simulation Unit
+## Simulation Unit
 The following diagram gives an overview of the classes of the Simulation Unit which will be detailed later on.  
   
 ![Simulation Unit Classes](https://cloud.githubusercontent.com/assets/13218942/9721415/ea423ed0-5591-11e5-9f9f-4bc7baa43aa2.png)
