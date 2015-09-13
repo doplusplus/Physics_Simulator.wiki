@@ -5,4 +5,5 @@ Tests are performed at each steps of the development to ensure that each the dif
       - Tests for the class Point:  
          + nullity test checks if the procedure "nullify" sets each coordinate to zero.
          + all 3 "CreatePoint_nx_ny_nz" procedures check the constructor with argument creates points with the expected coordinates.
-         + 
+         + PlaceTest checks that the "place" procedure sets each coordinate as specified.  
+         + The AdditionTest checks the + operator behaviour.
