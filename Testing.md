@@ -1,4 +1,4 @@
-Tests are performed at each steps of the development to ensure that each the different modules are reliable and perform as intended. 
+Tests are performed at each steps of the development to ensure that each the different modules are reliable and perform as intended. Visual studio is used as IDE and the code is aimed at it.
 
 ## Unit Testing 
 Individual tests are created for each units and are run each time the code is changed in this same module or sub-modules.
