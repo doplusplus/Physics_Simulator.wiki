@@ -7,7 +7,8 @@ The following diagram shows the modules main classes and their interactions betw
 ## Simulation Unit
 The following diagram gives an overview of the classes of the Simulation Unit which will be detailed later on.  
   
-![Simulation Unit Classes V2](https://cloud.githubusercontent.com/assets/13218942/10321099/d5a9bfa4-6c6e-11e5-9383-248946b7c750.png)
+![Simulation Core](https://cloud.githubusercontent.com/assets/13218942/10325908/560d396e-6c8d-11e5-9cef-e4bed7a3c0e9.png)
+![Simulation Unit Classes V2](https://cloud.githubusercontent.com/assets/13218942/10325908/560d396e-6c8d-11e5-9cef-e4bed7a3c0e9.png)
 
 ### Notes:
 - The "update" procedure of the "Scene" class is made virtual in prevision of the second milestone (adding other physical elements). The base method will nevertheless be implemented as it will be reused in other classes and also we want to instantiate the physical element object on the other hand.
