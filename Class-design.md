@@ -7,7 +7,7 @@ The following diagram shows the modules main classes and their interactions betw
 ## Simulation Unit
 The following diagram gives an overview of the classes of the Simulation Unit which will be detailed later on.  
   
-![Simulation Core](https://cloud.githubusercontent.com/assets/13218942/10325908/560d396e-6c8d-11e5-9cef-e4bed7a3c0e9.png)
+![Simulation Core](https://cloud.githubusercontent.com/assets/13218942/10325907/560c01c0-6c8d-11e5-9d16-e4d8abafe41b.png)
 ![Simulation Unit Classes V2](https://cloud.githubusercontent.com/assets/13218942/10325908/560d396e-6c8d-11e5-9cef-e4bed7a3c0e9.png)
 
 ### Notes:
