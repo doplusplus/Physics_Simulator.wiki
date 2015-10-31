@@ -3,7 +3,7 @@ This beta version of the wiki will be useful all along the project development.
 The illustrations are not intended to follow any specific industry standard.
 
 ## Target
-The initial ambition of this project is to provide a way to simulate the behavior of a physical object under various forces and initial conditions in a given inertial frame of reference.  
+The initial ambition of this project is to provide a way to simulate the behavior of a physical object under various forces and initial conditions in a given inertial frame of reference and using a Newtonian approximation of the movement (We won't deal with photon's or any particle without mass).  
 A first milestone in the project development is the simulation of point as physical object. Other objects will then be added.
 The program can be illustrated as follows:
 
