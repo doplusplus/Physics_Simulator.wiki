@@ -16,4 +16,28 @@
 #General User interface specs:
 - Integrates a graphical interface
 - Can be used from a console
-		-> Allows super users functionalities
+     - Allows super users functionalities
+
+#GUI
+
+##User controls:
+- 2D or 3D modes selection
+	- 3D selected by default
+	- ensures only one mode is selected at a time
+	- forbids changes during simulation
+- Specifies Material Points and Rigid Solids
+        - routine check on creation
+- Specifies Mechanical actions ( constant, time linear, space linear) 
+- Determine optional forces (earth gravity, custom gravity, friction, buoyant forces, aerodynamic forces)
+- Supports mass and electrical charge dependent fields
+- Display all forces for each element prior to simulation
+- In simulation force tracking available
+- Real time and precision mode selectable
+	- Real time selected by default
+	- ensure only one mode is selected at a time
+	- forbid changes during simulation
+- Graphical representation of simulation available
+- Launch button
+        - routine check on launch
+##Graphical output:
+- In simulation coordinate display available
